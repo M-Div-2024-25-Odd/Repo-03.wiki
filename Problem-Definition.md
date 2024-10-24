@@ -1,6 +1,6 @@
 | Question                                         | Answer                        | Objective | Function | Constraint |
 |--------------------------------------------------|-------------------------------|-----------|----------|------------|
-| What is your budget?                             | $4000                        |           |          | Yes        |
+| What is your budget?                             | Rs.4000                        |           |          | Yes        |
 | What is your preferred dimensions?               | 2ft x 1ft x 1ft              |           |          | Yes        |
 | Which colour do you prefer?                      | Dark colour                  | Yes       |          |            |
 | Weight?                                         | 2-3 kg                       |           |          | Yes        |
@@ -14,12 +14,12 @@
 | Do you want the machine to run on solar power?   | No                           |           |          | Yes        |
 | Do you want a foldable machine?                  | No                           |           |          | Yes        |
 | Do you want the machine to be noise free?        | Yes                          |           | Yes      |            |
-| Speed of the machine?                            | (To be specified)            |           |          | Yes        |
+
 | Do you want the machine to sense wire?           | Yes                          |           | Yes      |            |
 | Machine build type?                              | Steel and Wood               |           |          | Yes        |
 | Do you want to receive any notifications?        | Yes                          |           |          | Yes        |
 | Do you want a good resale value?                 | Yes                          |           |          | Yes        |
-| Do you want any safety features?                 | (To be specified)            |           |          |            |
+
 
 
 
