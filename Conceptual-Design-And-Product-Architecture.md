@@ -14,10 +14,13 @@ The following functions are crucial for the wire bending process:
 ## 2.2 Function Tree
 ![Screenshot 2024-10-25 195108](https://github.com/user-attachments/assets/2727631f-90fb-45cc-b776-0d0107ac721a)
 ## 2.3 Functional Clustering
-![Screenshot 2024-10-25 195830](https://github.com/user-attachments/assets/c5824e1d-962f-4528-8ceb-1b4ad949c16b)
+
+![Screenshot 2024-10-25 231655](https://github.com/user-attachments/assets/d7243a96-d641-48e7-9998-39dba86d9c66)
 
 
 ## 2.4 Subsystems Identified
+![Screenshot 2024-10-25 231655](https://github.com/user-attachments/assets/e6bd3841-1932-4c96-bae3-9d6cb367d04b)
+
 1)Wire Handling Unit
 2)Interface Unit
 3)Wire Bending And Straightening
