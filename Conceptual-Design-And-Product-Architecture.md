@@ -9,5 +9,21 @@ The following functions are crucial for the wire bending process:
 | 4     | Bend the Wire                 |
 | 5     | Release the Wire              |
 | 6     | Indicate Process Completion    |
-| 7     | Inspect Bending Accuracy       |
-| 8     | Prepare for Next Cycle        |
+
+
+## 2.2 Function Tree
+![Screenshot 2024-10-25 195108](https://github.com/user-attachments/assets/2727631f-90fb-45cc-b776-0d0107ac721a)
+## 2.3 Functional Clustering
+![Screenshot 2024-10-25 195830](https://github.com/user-attachments/assets/c5824e1d-962f-4528-8ceb-1b4ad949c16b)
+
+
+## 2.4 Subsystems Identified
+1)Wire Handling Unit
+2)Interface Unit
+3)Wire Bending And Straightening
+
+## 2.5 Establishing Means- Morphological Chart
+![Screenshot 2024-10-25 231331](https://github.com/user-attachments/assets/5bbde919-1427-407a-93a4-18d783079264)
+
+## 2.6 Concept Generation
+
