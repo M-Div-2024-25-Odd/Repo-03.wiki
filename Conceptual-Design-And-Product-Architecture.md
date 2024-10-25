@@ -12,11 +12,14 @@ The following functions are crucial for the wire bending process:
 
 
 ## 2.2 Function Tree
-![Screenshot 2024-10-25 195108](https://github.com/user-attachments/assets/2727631f-90fb-45cc-b776-0d0107ac721a)
+![Screenshot 2024-10-26 001821](https://github.com/user-attachments/assets/6f700eb0-5079-429e-99b7-9ffbc10ac383)
+
 ## 2.3 Functional Clustering
 
 
-![Screenshot 2024-10-25 195830](https://github.com/user-attachments/assets/6cc954ff-23fc-4bb8-81c1-6cafb08a8ebe)
+
+
+![Screenshot 2024-10-26 001837](https://github.com/user-attachments/assets/95175a86-1c67-4654-a50f-682d4626c456)
 
 
 
