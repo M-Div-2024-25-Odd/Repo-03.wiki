@@ -58,6 +58,7 @@ The following functions are crucial for the wire bending process:
 
 
 ## 2.6.4 Concept 4
+![2d433a8a-a6b2-4825-96dd-85ea314e35f1](https://github.com/user-attachments/assets/5d692168-a623-44a0-a6bc-84c390306907)
 
 
 
@@ -82,7 +83,7 @@ The following functions are crucial for the wire bending process:
 
 | Design No. | Objective                | Score Allocated | Justification for the Score                            |
 |------------|--------------------------|------------------|-------------------------------------------------------|
-| 1          | Safety                   | 8                |                                                       |
+| 1          | Safety                   | 8                | Moving machinery can cause injury                                         |
 |            | Ease of Use             | 5                | Due to remote interface                               |
 |            | Portability              | 5                | Large Circle Machine                                   |
 |            | Use of Standard Parts    | 4                | Shaping circle machine and ball bearings are not feasible. |
