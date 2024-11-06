@@ -50,7 +50,7 @@ Design a automatic machine which should run on AC power supply and it should be 
 | SI No. | Constraints                       |
 |--------|-----------------------------------|
 | 1      | Budget is  Rs 4000                  |
-| 2      | Dimensions (Specify required size)|
+| 2      | Dimensions (2ft*1ft*1ft)|
 | 3      | Weight (2-3 kg)                  |
 
 Design a automatic machine which should run on AC power supply and it should be non foldable noise free machine made up of Steel and wood. The budget of the machine must be under 4000 and the machine should weigh 2 to 3 kg
