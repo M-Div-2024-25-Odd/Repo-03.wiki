@@ -49,7 +49,7 @@ Design a automatic machine which should run on AC power supply and it should be 
 ## Problem Definition 1.2(Identifying Constraints)
 | SI No. | Constraints                       |
 |--------|-----------------------------------|
-| 1      | Budget is $4000                  |
+| 1      | Budget is  Rs 4000                  |
 | 2      | Dimensions (Specify required size)|
 | 3      | Weight (2-3 kg)                  |
 
