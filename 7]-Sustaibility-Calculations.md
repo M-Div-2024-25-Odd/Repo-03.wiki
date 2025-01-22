@@ -2,6 +2,7 @@
 
 
 
+
 # Justification Of Material UsedAcrylic sheet
 Lower Embodied Energy: Acrylic sheet has a lower embodied energy compared to materials like glass or metal. The manufacturing process of acrylic sheets requires less energy, resulting in a reduced environmental impact.
 
